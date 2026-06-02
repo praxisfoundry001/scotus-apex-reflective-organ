@@ -60,4 +60,4 @@ Related background includes Constitutional Physiology, the Constitutional Civic 
 
 PDF available via DOI link:
 
-**DOI:** pending Zenodo publication
+**DOI:** https://doi.org/10.5281/zenodo.20476784
